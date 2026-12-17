@@ -387,6 +387,7 @@
 | 2 | [@otaviojava](https://github.com/otaviojava)/[**money-api-book-sampl…**](https://github.com/otaviojava/money-api-book-samples) | Samples of the money-api book |  |
 | 2 | [@rdiego26](https://github.com/rdiego26)/[**smart-jobs**](https://github.com/rdiego26/smart-jobs) |  |  |
 | 1 | [@kenionatan](https://github.com/kenionatan)/[**Android-GPS-service-to-mysql**](https://github.com/kenionatan/Android-GPS-service-to-mysql) | Android APP that get the actual location (Lat/Long) and stores it in a MySQL Database through a PHP API |  |
+| 1 | [@bitchballout](https://github.com/bitchballout)/[**yoio-bot**](https://github.com/bitchballout/yoio-bot) | Brazilian rule-based Android chatbot with no AI that learns slang and mounts its own replies | [:arrow_upper_right:](https://yoio.is-a.bot) |
 
 ### C# ###
 
